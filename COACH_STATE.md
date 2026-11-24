@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 4 (NumPy & Pandas Foundations)
-- **Last Completed Day:** **Day 23 Completed** (Pandas Series & DataFrames, inspecting tabular datasets, `.head()`, `.info()`, `loc` vs `iloc`, Boolean indexing & filtering + Chinese Lesson 6: Yes/No questions with 吗).
-- **Next Up:** **Day 24 (Cleaning data: missing values with .isna()/.dropna()/.fillna(), duplicates with .duplicated()/.drop_duplicates(), type casting with .astype())**.
+- **Last Completed Day:** **Day 24 Completed** (Data cleaning: `.isna()`, `.dropna()`, `.fillna()`, `.duplicated()`, `.drop_duplicates()`, `pd.to_numeric(..., errors="coerce")`, `.str.strip()/.lower()/.title()`; skipped Chinese Lesson 7 for today).
+- **Next Up:** **Day 25 (Filtering, sorting, `groupby`, aggregations `.agg()`, merging + Chinese Lesson 7 if ready)**.
 
 ---
 

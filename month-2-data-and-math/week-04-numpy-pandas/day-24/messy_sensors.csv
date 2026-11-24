@@ -1,0 +1,13 @@
+log_id,station,pressure_bar,temp_c,status
+1,Dhaka-North,210.5,42.1,ok
+2, dhaka-north ,212.0,,OK
+3,Dhaka-South,198.4,45.0,warning
+3,Dhaka-South,198.4,45.0,warning
+4,Chittagong-1,ERROR,48.2,fault
+5,Dhaka-North,,41.8,ok
+6,Chittagong-1,205.0,44.5, OK 
+7,Dhaka-South,201.2,43.0,ok
+7,Dhaka-South,201.2,43.0,ok
+8,Dhaka-North,215.3,,warning
+9,Chittagong-1,199.8,46.1,ok
+10,dhaka-south,N/A,44.0,fault
