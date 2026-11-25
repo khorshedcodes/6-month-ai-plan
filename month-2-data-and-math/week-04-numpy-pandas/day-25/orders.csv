@@ -1,0 +1,12 @@
+order_id,product_id,region,quantity
+1001,P1,Dhaka,2
+1002,P2,Chittagong,5
+1003,P1,Sylhet,1
+1004,P3,Dhaka,3
+1005,P4,Chittagong,2
+1006,P2,Dhaka,4
+1007,P5,Sylhet,1
+1008,P3,Chittagong,2
+1009,P1,Dhaka,3
+1010,P4,Sylhet,1
+1011,P6,Dhaka,2

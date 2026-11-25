@@ -5,8 +5,8 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 4 (Data Manipulation with NumPy & Pandas)
-- **Current Day:** Day 25 (Filtering, sorting, `groupby`, aggregations `.agg()`, merging)
-- **Days Completed:** 24 / 168
+- **Current Day:** Day 26 (Matplotlib & basic visualization: histograms, scatter, bar)
+- **Days Completed:** 25 / 168
 
 ---
 
@@ -14,7 +14,7 @@
 - [x] **Day 22:** NumPy arrays, shapes, dtype, indexing, broadcasting, vectorization
 - [x] **Day 23:** Pandas Series & DataFrame, reading CSVs, `.head()`, `.info()`, `loc` vs `iloc`
 - [x] **Day 24:** Cleaning data: missing values, duplicates, type conversions
-- [ ] **Day 25:** Filtering, sorting, `groupby`, aggregations (`.agg()`), merging
+- [x] **Day 25:** Filtering, sorting, `groupby`, aggregations (`.agg()`), merging
 - [ ] **Day 26:** Matplotlib & basic visualization (histograms, scatter, bar)
 - [ ] **Day 27:** Exploratory Data Analysis (EDA) end-to-end on real dataset
 - [ ] **Day 28:** **Week 4 Closed-Book Test & EDA Challenge**
