@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 4 (NumPy & Pandas Foundations)
-- **Last Completed Day:** **Day 25 Completed** (Merging `left` vs `inner`, computed columns, `.sort_values()`, `.groupby().agg()`, MultiIndex gotcha & preserving `df` + Chinese Lesson 7: daily routine verbs `měitiān`, `xuéxí`, `gōngzuò`, `zài`, `xiě dàimǎ`).
-- **Next Up:** **Day 26 (Matplotlib & basic visualization: line, bar, scatter, histogram + Chinese Lesson 8)**.
+- **Last Completed Day:** **Days 26–27 Makeup Combo Completed** (End-to-end EDA on CNG station telemetry + Matplotlib bar chart, histogram, and scatter plot saved as PNGs + Chinese Lesson 8: `zuótiān`, `jīntiān`, `míngtiān`, `xiūxi`, `kǎoshì`, `yǒu`).
+- **Next Up:** **Day 28 (Week 4 Closed-Book Test & EDA Challenge: NumPy, Pandas, Cleaning, GroupBy/Merge, Matplotlib + Mock Interview)**.
 
 ---
 
