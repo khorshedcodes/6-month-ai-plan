@@ -4,9 +4,20 @@
 - **Student Profile & Shift Rules:** See [ABOUT_ME.md](file:///f:/6%20month%20plan/ABOUT_ME.md)
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 2 — Data Manipulation & Math for Machine Learning
-- **Current Week:** Week 4 (Data Manipulation with NumPy & Pandas)
-- **Current Day:** Day 28 (Week 4 Closed-Book Test & EDA Challenge)
-- **Days Completed:** 27 / 168
+- **Current Week:** Week 5 (Math for Machine Learning)
+- **Current Day:** Day 29 (Mean, median, mode, variance, standard deviation, outliers, distributions)
+- **Days Completed:** 28 / 168
+
+---
+
+## Week 5 Progress Checklist
+- [ ] **Day 29:** Mean, median, mode, variance, standard deviation, outliers, distributions
+- [ ] **Day 30:** Probability basics, conditional probability, Bayes' theorem intuition
+- [ ] **Day 31:** Vectors, dot product, cosine similarity (embeddings & RAG foundation)
+- [ ] **Day 32:** Matrices, matrix multiplication (`@`), linear transformations
+- [ ] **Day 33:** Derivatives, slopes, gradients, and Gradient Descent intuition
+- [ ] **Day 34:** Implementing Linear Regression from scratch using NumPy & Gradient Descent
+- [ ] **Day 35:** **Week 5 Closed-Book Test**
 
 ---
 
@@ -17,7 +28,7 @@
 - [x] **Day 25:** Filtering, sorting, `groupby`, aggregations (`.agg()`), merging
 - [x] **Day 26:** Matplotlib & basic visualization (histograms, scatter, bar)
 - [x] **Day 27:** Exploratory Data Analysis (EDA) end-to-end on real dataset
-- [ ] **Day 28:** **Week 4 Closed-Book Test & EDA Challenge**
+- [x] **Day 28:** **Week 4 Closed-Book Test & EDA Challenge**
 - [x] **Day 15:** Decorators, closures, context managers (`__enter__`, `__exit__`)
 - [x] **Day 16:** Async Python basics (`async`, `await`, `asyncio.gather`) vs synchronous execution
 - [x] **Day 17:** CLI arguments (`argparse`), logging (`logging` module vs `print`)
@@ -34,6 +45,7 @@
 | **Week 1** | Python Basics | **Passed (85%)** | **Passed (CLI Expense Tracker)** | **Passed (Architecture Walkthrough)** | Solid grasp of data structures; reviewed `for...else` & `try...else` nuances |
 | **Week 2** | OOP, JSON, APIs, Pytest | **Passed (80%)** | **Passed (CLI Issue Tracker + Pytest)** | **Passed (Debugging Story & RCA)** | Mastered `@dataclass`, `pytest`, API requests; reviewed generator consumption |
 | **Week 3** | Advanced CLI & Packaging | **Passed (85%)** | **Passed (HackerNews CLI Aggregator)** | **Passed (Production Readiness Pipeline)** | Strong command of decorators, async, and logging; clarified dict O(1) hash jumps |
+| **Week 4** | NumPy, Pandas & Matplotlib | **Passed (92%)** | **Passed (85% — Delivery EDA Pipeline)** | **Passed (End-to-End EDA Workflow)** | Clean closed-book Pandas + Matplotlib pipeline; reviewed `left` merge table order & plotting aggregated summary vs raw df |
 
 ---
 

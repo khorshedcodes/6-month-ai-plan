@@ -1,0 +1,14 @@
+delivery_id,driver_id,city,distance_km,delivery_time_min
+1,D1,dhaka,12.5,35
+2,D2, Dhaka ,8.0,22
+3,D1,Chittagong,15.0,45
+4,D3,dhaka,6.5,
+5,D2,Sylhet,20.0,55
+5,D2,Sylhet,20.0,55
+6,D4,chittagong,N/A,40
+7,D1,Dhaka,10.0,28
+8,D3,Sylhet,18.5,50
+9,D4,Dhaka,14.0,38
+10,D2,Chittagong,11.0,32
+11,D99,Dhaka,9.5,25
+12,D3,Chittagong,16.0,48

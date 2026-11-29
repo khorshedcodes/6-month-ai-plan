@@ -31,9 +31,9 @@
 ## 3. Current Progress Snapshot
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
-- **Current Week:** Week 4 (NumPy & Pandas Foundations)
-- **Last Completed Day:** **Days 26–27 Makeup Combo Completed** (End-to-end EDA on CNG station telemetry + Matplotlib bar chart, histogram, and scatter plot saved as PNGs + Chinese Lesson 8: `zuótiān`, `jīntiān`, `míngtiān`, `xiūxi`, `kǎoshì`, `yǒu`).
-- **Next Up:** **Day 28 (Week 4 Closed-Book Test & EDA Challenge: NumPy, Pandas, Cleaning, GroupBy/Merge, Matplotlib + Mock Interview)**.
+- **Current Week:** Week 5 (Math for Machine Learning)
+- **Last Completed Day:** **Day 28 Completed — WEEK 4 GRADUATED!** (Passed Week 4 Closed-Book Exam: Quiz 92%, Coding 85%, Mock Interview Passed, Mandarin Lessons 5–8 Recap).
+- **Next Up:** **Day 29 (Math for ML: Mean, median, mode, variance, standard deviation, outliers, distributions — pure Python + NumPy verification + Chinese Lesson 9)**.
 
 ---
 
