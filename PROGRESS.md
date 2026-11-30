@@ -5,13 +5,13 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Current Day:** Day 29 (Mean, median, mode, variance, standard deviation, outliers, distributions)
-- **Days Completed:** 28 / 168
+- **Current Day:** Day 30 (Probability basics, conditional probability, Bayes' theorem intuition)
+- **Days Completed:** 29 / 168
 
 ---
 
 ## Week 5 Progress Checklist
-- [ ] **Day 29:** Mean, median, mode, variance, standard deviation, outliers, distributions
+- [x] **Day 29:** Mean, median, mode, variance, standard deviation, outliers, distributions
 - [ ] **Day 30:** Probability basics, conditional probability, Bayes' theorem intuition
 - [ ] **Day 31:** Vectors, dot product, cosine similarity (embeddings & RAG foundation)
 - [ ] **Day 32:** Matrices, matrix multiplication (`@`), linear transformations

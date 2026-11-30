@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 28 Completed — WEEK 4 GRADUATED!** (Passed Week 4 Closed-Book Exam: Quiz 92%, Coding 85%, Mock Interview Passed, Mandarin Lessons 5–8 Recap).
-- **Next Up:** **Day 29 (Math for ML: Mean, median, mode, variance, standard deviation, outliers, distributions — pure Python + NumPy verification + Chinese Lesson 9)**.
+- **Last Completed Day:** **Day 29 Completed** (Descriptive stats from scratch in pure Python: mean, median, variance, std dev, Z-score outlier detection; clarified std dev = spread/consistency vs median = robust center; skipped Chinese Lesson 9 for today).
+- **Next Up:** **Day 30 (Probability basics, conditional probability, Bayes' theorem intuition for spam filtering + Chinese Lesson 9 if ready)**.
 
 ---
 
