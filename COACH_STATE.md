@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 29 Completed** (Descriptive stats from scratch in pure Python: mean, median, variance, std dev, Z-score outlier detection; clarified std dev = spread/consistency vs median = robust center; skipped Chinese Lesson 9 for today).
-- **Next Up:** **Day 30 (Probability basics, conditional probability, Bayes' theorem intuition for spam filtering + Chinese Lesson 9 if ready)**.
+- **Last Completed Day:** **Day 30 Completed** (Probability, conditional probability, Bayes' Theorem in pure Python: `bayes_posterior` & `spam_probability_for_word`; skipped Chinese Lesson 9 as student was drained).
+- **Next Up:** **Day 31 (Vectors, dot product, cosine similarity — the math behind LLM embeddings & RAG + Chinese Lesson 9 when rested)**.
 
 ---
 
