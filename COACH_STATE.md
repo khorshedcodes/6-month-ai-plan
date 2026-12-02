@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 30 Completed** (Probability, conditional probability, Bayes' Theorem in pure Python: `bayes_posterior` & `spam_probability_for_word`; skipped Chinese Lesson 9 as student was drained).
-- **Next Up:** **Day 31 (Vectors, dot product, cosine similarity — the math behind LLM embeddings & RAG + Chinese Lesson 9 when rested)**.
+- **Last Completed Day:** **Day 31 Completed (Code-Only Mode)** (Vectors, `dot_product`, `magnitude`, `cosine_similarity` in pure Python + mini RAG document ranking: `'AI for CNG Sensors'` scored `0.9959`).
+- **Next Up:** **Day 32 (Matrices, matrix multiplication `@`, linear transformations — connecting to ML weights × inputs)**.
 
 ---
 

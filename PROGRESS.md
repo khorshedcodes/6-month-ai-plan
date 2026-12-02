@@ -5,15 +5,15 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Current Day:** Day 31 (Vectors, dot product, cosine similarity — foundation of embeddings & RAG)
-- **Days Completed:** 30 / 168
+- **Current Day:** Day 32 (Matrices, matrix multiplication `@`, linear transformations)
+- **Days Completed:** 31 / 168
 
 ---
 
 ## Week 5 Progress Checklist
 - [x] **Day 29:** Mean, median, mode, variance, standard deviation, outliers, distributions
 - [x] **Day 30:** Probability basics, conditional probability, Bayes' theorem intuition
-- [ ] **Day 31:** Vectors, dot product, cosine similarity (embeddings & RAG foundation)
+- [x] **Day 31:** Vectors, dot product, cosine similarity (embeddings & RAG foundation)
 - [ ] **Day 32:** Matrices, matrix multiplication (`@`), linear transformations
 - [ ] **Day 33:** Derivatives, slopes, gradients, and Gradient Descent intuition
 - [ ] **Day 34:** Implementing Linear Regression from scratch using NumPy & Gradient Descent
