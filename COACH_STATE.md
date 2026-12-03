@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 31 Completed (Code-Only Mode)** (Vectors, `dot_product`, `magnitude`, `cosine_similarity` in pure Python + mini RAG document ranking: `'AI for CNG Sensors'` scored `0.9959`).
-- **Next Up:** **Day 32 (Matrices, matrix multiplication `@`, linear transformations — connecting to ML weights × inputs)**.
+- **Last Completed Day:** **Day 32 Completed (Code-Only Mode)** (Matrices, `mat_vec_mul`, NumPy `@` multiplication, shape compatibility `(4,3) @ (3,2) -> (4,2)`, transpose `.T`, and multi-neuron linear layer `X @ W + b`).
+- **Next Up:** **Day 33 (Derivatives, slopes, gradients, and 1D Gradient Descent in Python — how ML models actually learn!)**.
 
 ---
 
