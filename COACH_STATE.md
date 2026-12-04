@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 32 Completed (Code-Only Mode)** (Matrices, `mat_vec_mul`, NumPy `@` multiplication, shape compatibility `(4,3) @ (3,2) -> (4,2)`, transpose `.T`, and multi-neuron linear layer `X @ W + b`).
-- **Next Up:** **Day 33 (Derivatives, slopes, gradients, and 1D Gradient Descent in Python — how ML models actually learn!)**.
+- **Last Completed Day:** **Day 33 Completed** (Derivatives, slopes, and 1D Gradient Descent from scratch in pure Python: converged `x = 10.0 -> 3.0087` with loss `0.000075` in 30 steps; stopped late at night after Stage 2).
+- **Next Up:** **Day 34 (Implementing Linear Regression from scratch using NumPy & Gradient Descent + plotting the loss curve)**.
 
 ---
 

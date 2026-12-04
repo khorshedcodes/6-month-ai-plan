@@ -5,8 +5,8 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Current Day:** Day 33 (Derivatives, slopes, gradients, and Gradient Descent intuition)
-- **Days Completed:** 32 / 168
+- **Current Day:** Day 34 (Implementing Linear Regression from scratch using NumPy & Gradient Descent)
+- **Days Completed:** 33 / 168
 
 ---
 
@@ -15,7 +15,7 @@
 - [x] **Day 30:** Probability basics, conditional probability, Bayes' theorem intuition
 - [x] **Day 31:** Vectors, dot product, cosine similarity (embeddings & RAG foundation)
 - [x] **Day 32:** Matrices, matrix multiplication (`@`), linear transformations
-- [ ] **Day 33:** Derivatives, slopes, gradients, and Gradient Descent intuition
+- [x] **Day 33:** Derivatives, slopes, gradients, and Gradient Descent intuition
 - [ ] **Day 34:** Implementing Linear Regression from scratch using NumPy & Gradient Descent
 - [ ] **Day 35:** **Week 5 Closed-Book Test**
 
