@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
 - **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 33 Completed** (Derivatives, slopes, and 1D Gradient Descent from scratch in pure Python: converged `x = 10.0 -> 3.0087` with loss `0.000075` in 30 steps; stopped late at night after Stage 2).
-- **Next Up:** **Day 34 (Implementing Linear Regression from scratch using NumPy & Gradient Descent + plotting the loss curve)**.
+- **Last Completed Day:** **Day 34 Completed** (Built Linear Regression from scratch using NumPy + Gradient Descent: learned `w=2.4, b=7.0` from `2.5x+7`, predicted `36.4` at `x=12.0`, saved `loss_curve.png`).
+- **Next Up:** **Day 35 (Week 5 Closed-Book Test: Stats, Bayes' Theorem, Cosine Similarity, Matrices `@`, Gradient Descent + Linear Regression)**.
 
 ---
 
