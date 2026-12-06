@@ -30,10 +30,10 @@
 
 ## 3. Current Progress Snapshot
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
-- **Current Phase:** Phase 2 — Data Manipulation & Math for Machine Learning
-- **Current Week:** Week 5 (Math for Machine Learning)
-- **Last Completed Day:** **Day 34 Completed** (Built Linear Regression from scratch using NumPy + Gradient Descent: learned `w=2.4, b=7.0` from `2.5x+7`, predicted `36.4` at `x=12.0`, saved `loss_curve.png`).
-- **Next Up:** **Day 35 (Week 5 Closed-Book Test: Stats, Bayes' Theorem, Cosine Similarity, Matrices `@`, Gradient Descent + Linear Regression)**.
+- **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
+- **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
+- **Last Completed Day:** **Day 35 Completed — WEEK 5 & MONTH 2 GRADUATED!** (Passed Week 5 Closed-Book Exam: Quiz 83%, Coding 95%, Mock Interview Q5 Passed).
+- **Next Up:** **Day 36 (Supervised vs Unsupervised ML, Train/Test Split, Data Leakage prevention, and first Scikit-Learn model)**.
 
 ---
 

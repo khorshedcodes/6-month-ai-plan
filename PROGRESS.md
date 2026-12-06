@@ -3,10 +3,21 @@
 ## Current Position
 - **Student Profile & Shift Rules:** See [ABOUT_ME.md](file:///f:/6%20month%20plan/ABOUT_ME.md)
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
-- **Current Phase:** Month 2 — Data Manipulation & Math for Machine Learning
-- **Current Week:** Week 5 (Math for Machine Learning)
-- **Current Day:** Day 35 (Week 5 Closed-Book Test — Math for Machine Learning)
-- **Days Completed:** 34 / 168
+- **Current Phase:** Month 3 — Machine Learning Fundamentals (Scikit-Learn)
+- **Current Week:** Week 6 (Supervised ML, Train/Test Split, Linear & Logistic Regression)
+- **Current Day:** Day 36 (Supervised vs Unsupervised ML, Train/Test Split, First Scikit-Learn Model)
+- **Days Completed:** 35 / 168
+
+---
+
+## Week 6 Progress Checklist
+- [ ] **Day 36:** Supervised vs Unsupervised ML, Train/Test Split, Data Leakage prevention
+- [ ] **Day 37:** Linear Regression with Scikit-Learn (MAE, MSE, RMSE, $R^2$)
+- [ ] **Day 38:** Classification & Logistic Regression (Sigmoid, probabilities, decision boundary)
+- [ ] **Day 39:** Feature Scaling (`StandardScaler`), `Pipeline`, encoding categorical features
+- [ ] **Day 40:** End-to-End Scikit-Learn Classification Project (clean -> split -> pipeline -> evaluate)
+- [ ] **Day 41:** Model Debugging & Hyperparameter Tuning basics
+- [ ] **Day 42:** **Week 6 Closed-Book Test & Scikit-Learn Challenge**
 
 ---
 
@@ -17,7 +28,7 @@
 - [x] **Day 32:** Matrices, matrix multiplication (`@`), linear transformations
 - [x] **Day 33:** Derivatives, slopes, gradients, and Gradient Descent intuition
 - [x] **Day 34:** Implementing Linear Regression from scratch using NumPy & Gradient Descent
-- [ ] **Day 35:** **Week 5 Closed-Book Test**
+- [x] **Day 35:** **Week 5 Closed-Book Test**
 
 ---
 
@@ -46,6 +57,7 @@
 | **Week 2** | OOP, JSON, APIs, Pytest | **Passed (80%)** | **Passed (CLI Issue Tracker + Pytest)** | **Passed (Debugging Story & RCA)** | Mastered `@dataclass`, `pytest`, API requests; reviewed generator consumption |
 | **Week 3** | Advanced CLI & Packaging | **Passed (85%)** | **Passed (HackerNews CLI Aggregator)** | **Passed (Production Readiness Pipeline)** | Strong command of decorators, async, and logging; clarified dict O(1) hash jumps |
 | **Week 4** | NumPy, Pandas & Matplotlib | **Passed (92%)** | **Passed (85% — Delivery EDA Pipeline)** | **Passed (End-to-End EDA Workflow)** | Clean closed-book Pandas + Matplotlib pipeline; reviewed `left` merge table order & plotting aggregated summary vs raw df |
+| **Week 5** | Math for Machine Learning | **Passed (83%)** | **Passed (95% — Cosine, Matrix & GD)** | **Passed (Gradient Descent & LR)** | Built stats, Bayes, cosine similarity, matrix layer & linear regression from scratch; locked in std dev = spread & learning rate = step size |
 
 ---
 
