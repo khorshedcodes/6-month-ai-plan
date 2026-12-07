@@ -5,13 +5,13 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised ML, Train/Test Split, Linear & Logistic Regression)
-- **Current Day:** Day 36 (Supervised vs Unsupervised ML, Train/Test Split, First Scikit-Learn Model)
-- **Days Completed:** 35 / 168
+- **Current Day:** Day 37 (Linear Regression Evaluation Metrics: MAE, MSE, RMSE, $R^2$)
+- **Days Completed:** 36 / 168
 
 ---
 
 ## Week 6 Progress Checklist
-- [ ] **Day 36:** Supervised vs Unsupervised ML, Train/Test Split, Data Leakage prevention
+- [x] **Day 36:** Supervised vs Unsupervised ML, Train/Test Split, Data Leakage prevention
 - [ ] **Day 37:** Linear Regression with Scikit-Learn (MAE, MSE, RMSE, $R^2$)
 - [ ] **Day 38:** Classification & Logistic Regression (Sigmoid, probabilities, decision boundary)
 - [ ] **Day 39:** Feature Scaling (`StandardScaler`), `Pipeline`, encoding categorical features

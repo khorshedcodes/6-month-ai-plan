@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
-- **Last Completed Day:** **Day 35 Completed — WEEK 5 & MONTH 2 GRADUATED!** (Passed Week 5 Closed-Book Exam: Quiz 83%, Coding 95%, Mock Interview Q5 Passed).
-- **Next Up:** **Day 36 (Supervised vs Unsupervised ML, Train/Test Split, Data Leakage prevention, and first Scikit-Learn model)**.
+- **Last Completed Day:** **Day 36 Completed** (Installed `scikit-learn 1.9.1`; supervised vs unsupervised, regression vs classification, `train_test_split(test_size=0.2, random_state=42)`, data leakage, and first `LinearRegression` model predicting housing prices cleanly).
+- **Next Up:** **Day 37 (Evaluating Regression Models with Scikit-Learn: MAE, MSE, RMSE, and $R^2$ score)**.
 
 ---
 
