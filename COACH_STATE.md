@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
-- **Last Completed Day:** **Day 36 Completed** (Installed `scikit-learn 1.9.1`; supervised vs unsupervised, regression vs classification, `train_test_split(test_size=0.2, random_state=42)`, data leakage, and first `LinearRegression` model predicting housing prices cleanly).
-- **Next Up:** **Day 37 (Evaluating Regression Models with Scikit-Learn: MAE, MSE, RMSE, and $R^2$ score)**.
+- **Last Completed Day:** **Day 37 Completed** (Regression evaluation metrics MAE, MSE, RMSE, $R^2$; compared 1-feature baseline `MAE=20.54, RMSE=30.34, R²=0.97` vs 3-feature model `MAE=6.30, RMSE=8.82, R²=1.00`; locked in `X_train, X_test, y_train, y_test` split order).
+- **Next Up:** **Day 38 (Classification & Logistic Regression — Sigmoid, `.predict()` vs `.predict_proba()`, Accuracy & Decision Boundary)**.
 
 ---
 
