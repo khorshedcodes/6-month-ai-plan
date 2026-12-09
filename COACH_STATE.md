@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
-- **Last Completed Day:** **Day 37 Completed** (Regression evaluation metrics MAE, MSE, RMSE, $R^2$; compared 1-feature baseline `MAE=20.54, RMSE=30.34, R²=0.97` vs 3-feature model `MAE=6.30, RMSE=8.82, R²=1.00`; locked in `X_train, X_test, y_train, y_test` split order).
-- **Next Up:** **Day 38 (Classification & Logistic Regression — Sigmoid, `.predict()` vs `.predict_proba()`, Accuracy & Decision Boundary)**.
+- **Last Completed Day:** **Day 38 Completed** (Binary Classification with `LogisticRegression`: Sigmoid intuition, `stratify=y`, `accuracy_score`, `confusion_matrix`, `.predict()` vs `.predict_proba()`, and custom `0.30` safety threshold on CNG compressor fault data).
+- **Next Up:** **Day 39 (Feature Scaling with `StandardScaler`, `OneHotEncoder`, and `Pipeline` / `ColumnTransformer` to prevent data leakage)**.
 
 ---
 
