@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
-- **Last Completed Day:** **Day 38 Completed** (Binary Classification with `LogisticRegression`: Sigmoid intuition, `stratify=y`, `accuracy_score`, `confusion_matrix`, `.predict()` vs `.predict_proba()`, and custom `0.30` safety threshold on CNG compressor fault data).
-- **Next Up:** **Day 39 (Feature Scaling with `StandardScaler`, `OneHotEncoder`, and `Pipeline` / `ColumnTransformer` to prevent data leakage)**.
+- **Last Completed Day:** **Day 39 Completed** (Production `ColumnTransformer` + `Pipeline` with `StandardScaler` + `OneHotEncoder(handle_unknown="ignore")` + `LogisticRegression`; verified zero-crash inference on unseen `"Freelance"` category).
+- **Next Up:** **Day 40 (End-to-End Scikit-Learn Project: handling missing values INSIDE a Pipeline with `SimpleImputer`, saving/loading models with `joblib`)**.
 
 ---
 

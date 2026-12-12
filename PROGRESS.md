@@ -5,8 +5,8 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised ML, Train/Test Split, Linear & Logistic Regression)
-- **Current Day:** Day 39 (Feature Scaling `StandardScaler`, `Pipeline`, encoding categorical features)
-- **Days Completed:** 38 / 168
+- **Current Day:** Day 40 (End-to-End Scikit-Learn Classification Project: messy data -> Imputer + Scaler + OneHotEncoder Pipeline -> Evaluate & Save Model)
+- **Days Completed:** 39 / 168
 
 ---
 
@@ -14,7 +14,7 @@
 - [x] **Day 36:** Supervised vs Unsupervised ML, Train/Test Split, Data Leakage prevention
 - [x] **Day 37:** Linear Regression with Scikit-Learn (MAE, MSE, RMSE, $R^2$)
 - [x] **Day 38:** Classification & Logistic Regression (Sigmoid, probabilities, decision boundary)
-- [ ] **Day 39:** Feature Scaling (`StandardScaler`), `Pipeline`, encoding categorical features
+- [x] **Day 39:** Feature Scaling (`StandardScaler`), `Pipeline`, encoding categorical features
 - [ ] **Day 40:** End-to-End Scikit-Learn Classification Project (clean -> split -> pipeline -> evaluate)
 - [ ] **Day 41:** Model Debugging & Hyperparameter Tuning basics
 - [ ] **Day 42:** **Week 6 Closed-Book Test & Scikit-Learn Challenge**
