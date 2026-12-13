@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
-- **Last Completed Day:** **Day 39 Completed** (Production `ColumnTransformer` + `Pipeline` with `StandardScaler` + `OneHotEncoder(handle_unknown="ignore")` + `LogisticRegression`; verified zero-crash inference on unseen `"Freelance"` category).
-- **Next Up:** **Day 40 (End-to-End Scikit-Learn Project: handling missing values INSIDE a Pipeline with `SimpleImputer`, saving/loading models with `joblib`)**.
+- **Last Completed Day:** **Day 40 Completed** (End-to-end production churn pipeline: nested `SimpleImputer` + `StandardScaler`/`OneHotEncoder` inside `ColumnTransformer` + `Pipeline`, persisted with `joblib.dump`/`joblib.load`, tested on messy `np.nan` live inputs).
+- **Next Up:** **Day 41 (Model Debugging, Regularization `C`, Cross-Validation `cross_val_score`, and Hyperparameter Tuning with `GridSearchCV`)**.
 
 ---
 
