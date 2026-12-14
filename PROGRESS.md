@@ -5,8 +5,8 @@
 - **Weekly Schedule Rule:** **6 Active Study Days + Friday OFF** (University & Shift Recovery Day)
 - **Current Phase:** Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised ML, Train/Test Split, Linear & Logistic Regression)
-- **Current Day:** Day 41 (Model Debugging, Regularization & Hyperparameter Tuning with `GridSearchCV`)
-- **Days Completed:** 40 / 168
+- **Current Day:** Day 42 (Week 6 Closed-Book Test & Scikit-Learn Challenge)
+- **Days Completed:** 41 / 168
 
 ---
 
@@ -16,7 +16,7 @@
 - [x] **Day 38:** Classification & Logistic Regression (Sigmoid, probabilities, decision boundary)
 - [x] **Day 39:** Feature Scaling (`StandardScaler`), `Pipeline`, encoding categorical features
 - [x] **Day 40:** End-to-End Scikit-Learn Classification Project (clean -> split -> pipeline -> evaluate)
-- [ ] **Day 41:** Model Debugging & Hyperparameter Tuning basics
+- [x] **Day 41:** Model Debugging & Hyperparameter Tuning basics
 - [ ] **Day 42:** **Week 6 Closed-Book Test & Scikit-Learn Challenge**
 
 ---

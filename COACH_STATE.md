@@ -32,8 +32,8 @@
 - **Total Plan:** 6 Months (24 Weeks / 168 Days)
 - **Current Phase:** Phase 2 / Month 3 — Machine Learning Fundamentals (Scikit-Learn)
 - **Current Week:** Week 6 (Supervised vs Unsupervised, Train/Test Split, Linear & Logistic Regression)
-- **Last Completed Day:** **Day 40 Completed** (End-to-end production churn pipeline: nested `SimpleImputer` + `StandardScaler`/`OneHotEncoder` inside `ColumnTransformer` + `Pipeline`, persisted with `joblib.dump`/`joblib.load`, tested on messy `np.nan` live inputs).
-- **Next Up:** **Day 41 (Model Debugging, Regularization `C`, Cross-Validation `cross_val_score`, and Hyperparameter Tuning with `GridSearchCV`)**.
+- **Last Completed Day:** **Day 41 Completed** (Parameters vs hyperparameters, regularization `C`, 5-fold `cross_val_score`, and `GridSearchCV` on a `Pipeline` using `load_breast_cancer`: best `C=0.1`, 98.02% CV, 97.37% test accuracy).
+- **Next Up:** **Day 42 (Week 6 Closed-Book Test & Scikit-Learn Challenge: Train/Test Split, Regression Metrics, Logistic Regression, Pipelines, Imputation, GridSearchCV + Mock Interview)**.
 
 ---
 
